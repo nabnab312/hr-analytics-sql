@@ -50,5 +50,5 @@ Setelah dibandingkan **di posisi yang sama**, tidak ditemukan gap gaji gender ma
 `SELECT` · `WHERE` · `GROUP BY` · `HAVING` · `CASE WHEN` · agregasi bersyarat · fungsi tanggal · `VIEW` · subquery · CTE (`WITH`) · window function (`ROW_NUMBER`, `RANK`, `NTILE`, `SUM OVER`, `AVG OVER`)
 
 ---
-**Nabila** · Intern HR Data Analyst
+**Nabila** 
 
