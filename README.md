@@ -2,13 +2,6 @@
 
 Analisis data HR sebuah perusahaan fiktif (311 karyawan) menggunakan **MySQL**, untuk menjawab pertanyaan bisnis seputar **performa, diversity, rekrutmen, turnover, dan keadilan gaji**.
 
-## 📂 Isi Repository
-
-| File | Isi |
-|---|---|
-| `hr_dataset_mysql.sql` | `CREATE TABLE` + `INSERT` 311 baris data yang sudah dibersihkan |
-| `hr_analisis_queries.sql` | Query analisis untuk 5 pertanyaan bisnis utama |
-| `latihan_sql_hr_kunci_jawaban.sql` | 28 soal latihan SQL (easy → hard) beserta jawabannya |
 
 ## 🗂️ Dataset
 
